@@ -84,7 +84,7 @@ td
 
 
 
-## Project Milestone 1
+## Project Milestone 1 - WEEK 11
 ### Due date : Nov 13, 2023
 
 **TASK | DESCRIPTION | POC | BACK UP | FINAL DEADLINE | STATUS**
