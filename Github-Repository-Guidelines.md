@@ -8,8 +8,8 @@
 ![2](https://github.com/user-attachments/assets/56020904-3a4d-43b9-ac11-a54f6331a1f0)
 
 4. After your work is done, try to commit the changes to **development branch**
-!!! Important !!! PLEASE DO NOT USE main or test branch
-![4](https://github.com/user-attachments/assets/a3a5ef11-c1e7-4466-afb6-24d593374436)
+**!!! Important !!! PLEASE DO NOT USE main or test branch**
+![4](https://github.com/user-attachments/assets/1be3e804-3c82-4a5c-96f4-4460d011697e)
 
 5. And push origin
 ![image](https://github.com/user-attachments/assets/e4ea5725-74c6-45fb-be7b-711dc23d4230)
