@@ -1,7 +1,7 @@
 **GOOGLE DRIVE REPO**
 * https://drive.google.com/drive/folders/1-JVT20KwukBnF8dSHM8qrGwW4NWsTSa_
 
-**WEEK 9 - Direct link to PPT Presentation **
+**WEEK 9 - Direct link to PPT Presentation**
 * https://docs.google.com/presentation/d/1TObOCD9TfSsWkhhEG-YX3T4KxtYHnx9-io9_k89Y9UU/edit#slide=id.g30feab1811e_3_51
 
 **WEEK 9 - Direct link to PDF Presentation** 
