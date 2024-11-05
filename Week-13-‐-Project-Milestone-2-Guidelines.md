@@ -1,4 +1,4 @@
-Project Milestone 2 Submission Guidelines
+### Project Milestone 2 Submission Guidelines
 
 1. Master Doc/Slides and Learnings (Explain your learnings and demo your master doc/slides) - 15 pts
 
