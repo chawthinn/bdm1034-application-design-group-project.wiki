@@ -9,3 +9,6 @@
 
 **JIRA Project Board**  
 * https://robo-advisor-application-design.atlassian.net/jira/software/projects/SCRUM/boards/1
+
+**Confluence Documentation**
+* https://robo-advisor-application-design.atlassian.net/wiki/spaces/SCRUM/overview
