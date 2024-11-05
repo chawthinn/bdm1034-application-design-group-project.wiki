@@ -85,7 +85,7 @@ td
 
 
 ##  Project Milestone 1 Deliverables
-### Due date : Nov 13, 2023
+### Due date : Nov 13, 2024
 
 **TASK | DESCRIPTION | POC | BACK UP | FINAL DEADLINE | STATUS**
 -- | -- | -- | -- | -- | --
