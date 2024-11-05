@@ -1,4 +1,4 @@
-**GOOGLE DRIVE REPO**
+**GOOGLE Drive Repository**
 * https://drive.google.com/drive/folders/1-JVT20KwukBnF8dSHM8qrGwW4NWsTSa_
 
 **WEEK 9 - Direct link to PPT Presentation**
