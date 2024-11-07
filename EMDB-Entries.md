@@ -2,11 +2,13 @@
 
 **1. Pick one, copy and paste to SECTION table**
 
-**2. Please don't forget to comment what was the commit for - ex : inserted risk info**
+**2. Section table can be found in DEVELOP branch -> educational_module folder -> section tables.csv**
 
-**3. Once you select one, DELETE it from this list**
+**3. Please don't forget to comment what was the commit for - ex : inserted risk info**
 
-**4. thank you!**
+**4. Once you select one, DELETE it from this list**
+
+**5. thank you!**
 
 
 102,1,risk,"Risk refers to the possibility of your investments performing below your expectations. Different investments carry different levels of risk.Your risk capacity is how much risk you can afford to take on. It’s based on factors such as your financial situation and how much time you have to invest.",info,risk,11/4/2024,
