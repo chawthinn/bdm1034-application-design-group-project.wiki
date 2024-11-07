@@ -1,8 +1,11 @@
 **If you have not done any commits for this week, you may select one entry from the below list and add this in the section table of our edu module db.**
 
-**1. Pick one, copy and paste to SECTION table 
+**1. Pick one, copy and paste to SECTION table**
+
 **2. Please don't forget to comment what was the commit for - ex : inserted risk info**
+
 **3. Once you select one, DELETE it from this list**
+
 **4. thank you!**
 
 
