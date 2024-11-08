@@ -90,7 +90,7 @@ td
 **TASK | DESCRIPTION | POC | BACK UP | FINAL DEADLINE | STATUS**
 -- | -- | -- | -- | -- | --
 Project Board   Walkthrough | Walk   through the project board, demonstrate how you are using agile and project   mgmt techniques to run a smooth project in a group | Chaw | Joyce|   |  
-Data Gathering | Explain   how your data gathering has been going, what are your mechanisms for live   data gathering and how much data has been gathered through it | Bo | Joyce |   |  
+Data Gathering | Explain   how your data gathering has been going, what are your mechanisms for live   data gathering and how much data has been gathered through it | Bo | Jenny, Joyce |   |  
 Data   Pipelines Demo | Explain   how your pipelines will be useful to an organization for   processing/transforming their data and monitoring their systems, what metrics   can be monitored and what actions can be taken if the metrics dont behave as   expected | Mugil | Ricardo , Chaw |   |  
 Insights | Identify   3 actionable insights leveraging your understanding of your data, statistical   techniques, explain how these insights can be used by an organization and   what impact will they lead to | Ramandeep | Japjeet |   |  
 
