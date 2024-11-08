@@ -10,9 +10,8 @@
 
 **5. thank you!**
 
-202,2,stock,"A stock represents a share in the ownership of a company, including a claim on the company's earnings and assets. As such, stockholders are partial owners of the company. When the value of the business rises or falls, so does the value of the stockFrom : Understanding stocks. (n.d.). Schwab Brokerage",info,stock,11/7/2024,
 
-102,1,time horizon,"Time horizons are periods where investments are held until they are needed. The length of an investment horizon will determine what types of investment products are most suitable for the investor's goals. Typically, investors seek stable assets for short-term investing. Riskier investments are more acceptable on a longer-term investment horizon.From : Chen, J. (2023b, May 10). Investment Time horizon: Definition and Role in Investing. Investopedia",info,time-horizon,11/7/2024,
+
 
 301,3,Risk Tolerance,"Your willingness to take risk. Reflects your personality, your beliefs and your investment experience.From : How do you think about risk as an investor? (n.d.). RBC Global Asset Management",info,risk-tolerance,11/7/2024,
 
