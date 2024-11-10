@@ -1,5 +1,4 @@
-**GOOGLE Drive Repository**
-* https://drive.google.com/drive/folders/1-JVT20KwukBnF8dSHM8qrGwW4NWsTSa_
+**# TOOLS**
 
 **JIRA**  
 * https://robo-advisor-application-design.atlassian.net/jira/software/projects/SCRUM/boards/1
@@ -21,3 +20,6 @@ https://drive.google.com/drive/folders/1YujUBVOuEnYknwsyUeA8hmY4ZnacmqmW
 
 **WEEK 9 - Direct link to PDF Presentation** 
 * https://docs.google.com/document/d/1438MStfwWam0C4R_UHRjXryOGRCON-UFlaLg0OvW92Y/edit?tab=t.0
+
+**GOOGLE Drive Repository**
+* https://drive.google.com/drive/folders/1-JVT20KwukBnF8dSHM8qrGwW4NWsTSa_
