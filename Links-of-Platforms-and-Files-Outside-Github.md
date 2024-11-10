@@ -1,4 +1,4 @@
-**# TOOLS**
+# **TOOLS**
 
 **JIRA**  
 * https://robo-advisor-application-design.atlassian.net/jira/software/projects/SCRUM/boards/1
