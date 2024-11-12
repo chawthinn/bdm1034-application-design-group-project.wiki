@@ -87,6 +87,10 @@ td
 ##  Project Milestone 1 Deliverables
 ### Due date : Nov 13, 2024
 
+**WEEK 11 - PPT and PDF Project Milestone**
+
+https://drive.google.com/drive/folders/1YujUBVOuEnYknwsyUeA8hmY4ZnacmqmW
+
 **TASK | DESCRIPTION | POC | BACK UP | FINAL DEADLINE | STATUS**
 -- | -- | -- | -- | -- | --
 Project Board   Walkthrough | Walk   through the project board, demonstrate how you are using agile and project   mgmt techniques to run a smooth project in a group | Chaw | Jenny|   |  
