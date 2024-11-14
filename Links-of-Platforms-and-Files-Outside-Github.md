@@ -13,7 +13,7 @@
 
 **WEEK 11 - PPT and PDF Project Milestone**
 
-https://drive.google.com/drive/folders/1YujUBVOuEnYknwsyUeA8hmY4ZnacmqmW
+* https://drive.google.com/drive/folders/1YujUBVOuEnYknwsyUeA8hmY4ZnacmqmW
 
 **WEEK 9 - Direct link to PPT Presentation**
 * https://docs.google.com/presentation/d/1TObOCD9TfSsWkhhEG-YX3T4KxtYHnx9-io9_k89Y9UU/edit#slide=id.g30feab1811e_3_51
