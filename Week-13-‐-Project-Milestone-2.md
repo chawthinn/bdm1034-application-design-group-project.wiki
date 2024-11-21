@@ -1,7 +1,7 @@
 ## Project Milestone 2 Submission Guidelines
  ### Due Date : Nov 27, 2024
 
-## **GOOGLE DRIVE : https://drive.google.com/drive/folders/1aoNe8dDTNJV7momZwZEIGfeGoBp-jdjg**
+## GOOGLE DRIVE : https://drive.google.com/drive/folders/1aoNe8dDTNJV7momZwZEIGfeGoBp-jdjg
 
 1. Master Doc/Slides and Learnings (Explain your learnings and demo your master doc/slides) - 15 pts
 
