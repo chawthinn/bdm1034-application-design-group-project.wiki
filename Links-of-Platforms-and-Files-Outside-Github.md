@@ -12,7 +12,7 @@
 # **PROJECT MILESTONE DOCUMENTS**
 
 **WEEK 13 - PPT and PDF Project Milestone 2**
-* https://drive.google.com/drive/folders/1aoNe8dDTNJV7momZwZEIGfeGoBp-jdjg**
+* https://drive.google.com/drive/folders/1aoNe8dDTNJV7momZwZEIGfeGoBp-jdjg
 
 **WEEK 11 - PPT and PDF Project Milestone 1**
 
