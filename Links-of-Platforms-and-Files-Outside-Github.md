@@ -11,7 +11,9 @@
 
 # **PROJECT MILESTONE DOCUMENTS**
 
-**WEEK 11 - PPT and PDF Project Milestone**
+**WEEK 13 - PPT and PDF Project Milestone 2**
+
+**WEEK 11 - PPT and PDF Project Milestone 1**
 
 * https://drive.google.com/drive/folders/1YujUBVOuEnYknwsyUeA8hmY4ZnacmqmW
 
