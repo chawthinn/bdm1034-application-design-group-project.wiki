@@ -13,5 +13,9 @@ https://missouri.qualtrics.com/jfe/form/SV_e5O9zdPbe1NDMWh
 
 https://smartasset.com/advisor-resources/risk-tolerance-questionnaires
 
+https://investor.vanguard.com/tools-calculators/investor-questionnaire#modal-start-quiz
+
+https://www.standardlife.co.uk/investments/tools/investment-risk
+
 ### **Feature Engineering Pipeline:**
 https://www.qwak.com/post/feature-engineering-pipeline#understanding-feature-engineering-pipelines
