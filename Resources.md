@@ -1,4 +1,4 @@
-**### Questionnaire**
+### **Questionnaire**
 
 What is the purpose of a risk tolerance questionnaire?
 Risk tolerance questionnaires are essentially learning tools advisors can use to better understand how comfortable their clients are with risk. A risk tolerance questionnaire can also be useful for determining how an investor’s comfort level aligns with their risk capacity.
